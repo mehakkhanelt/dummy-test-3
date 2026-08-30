@@ -1,0 +1,229 @@
+<!-- ... existing code ... -->
+        .reading-deck {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(500px, 1fr)); /* Larger minimum width for bigger cards */
+            gap: 1.75rem;
+            overflow-y: auto; 
+            padding-right: 1rem;
+            height: calc(100vh - 200px);
+        }
+<!-- ... existing code ... -->
+        <!-- ==================== SLIDE 2 ==================== -->
+        <div class="slide flex-col h-full w-full p-8 items-center justify-center overflow-y-auto custom-scroll" id="slide-2">
+            <div class="max-w-6xl w-full bg-white rounded-2xl shadow-lg p-8 border border-slate-100">
+                <span class="text-sm font-bold text-purple-500 uppercase tracking-wider mb-2 block">Stage 2: Vocabulary (Meaning)</span>
+                <h2 class="text-2xl font-bold text-slate-800 mb-4">Match the words to the pictures</h2>
+                
+                <div class="grid grid-cols-1 md:grid-cols-5 gap-6 mb-6">
+                    <!-- Image 1 -->
+                    <div class="flex flex-col items-center gap-3 bg-slate-50 p-3 rounded-xl border border-slate-200">
+                        <div class="w-full aspect-[4/3] rounded-lg overflow-hidden bg-slate-200 shadow-inner relative">
+                            <img src="remote island.jpg" onerror="this.src='https://placehold.co/400x300/cbd5e1/475569?text=Isolated+Beach'" alt="Isolated Beach" class="w-full h-full object-cover">
+                        </div>
+                        <select class="vocab-select w-full p-2 rounded border border-slate-300 text-sm focus:outline-none focus:border-purple-500" data-answer="remote">
+                            <option value="">Select word...</option>
+                            <option value="turquoise">Turquoise</option>
+                            <option value="extravagant">Extravagant</option>
+                            <option value="remote">Remote</option>
+                            <option value="amphitheater">Amphitheater</option>
+                            <option value="archaeological">Archaeological</option>
+                        </select>
+                    </div>
+                    <!-- Image 2 -->
+                    <div class="flex flex-col items-center gap-3 bg-slate-50 p-3 rounded-xl border border-slate-200">
+                        <div class="w-full aspect-[4/3] rounded-lg overflow-hidden bg-slate-200 shadow-inner relative">
+                            <img src="turquoise sea.jpg" onerror="this.src='https://placehold.co/400x300/cbd5e1/475569?text=Clear+Blue-Green+Sea'" alt="Clear Sea" class="w-full h-full object-cover">
+                        </div>
+                        <select class="vocab-select w-full p-2 rounded border border-slate-300 text-sm focus:outline-none focus:border-purple-500" data-answer="turquoise">
+                            <option value="">Select word...</option>
+                            <option value="turquoise">Turquoise</option>
+                            <option value="extravagant">Extravagant</option>
+                            <option value="remote">Remote</option>
+                            <option value="amphitheater">Amphitheater</option>
+                            <option value="archaeological">Archaeological</option>
+                        </select>
+                    </div>
+                    <!-- Image 3 -->
+                    <div class="flex flex-col items-center gap-3 bg-slate-50 p-3 rounded-xl border border-slate-200">
+                        <div class="w-full aspect-[4/3] rounded-lg overflow-hidden bg-slate-200 shadow-inner relative">
+                            <img src="extravagant hotel.jpg" onerror="this.src='https://placehold.co/400x300/cbd5e1/475569?text=Expensive+Las+Vegas+Hotel'" alt="Expensive Hotel" class="w-full h-full object-cover">
+                        </div>
+                        <select class="vocab-select w-full p-2 rounded border border-slate-300 text-sm focus:outline-none focus:border-purple-500" data-answer="extravagant">
+                            <option value="">Select word...</option>
+                            <option value="turquoise">Turquoise</option>
+                            <option value="extravagant">Extravagant</option>
+                            <option value="remote">Remote</option>
+                            <option value="amphitheater">Amphitheater</option>
+                            <option value="archaeological">Archaeological</option>
+                        </select>
+                    </div>
+                    <!-- Image 4 -->
+                    <div class="flex flex-col items-center gap-3 bg-slate-50 p-3 rounded-xl border border-slate-200">
+                        <div class="w-full aspect-[4/3] rounded-lg overflow-hidden bg-slate-200 shadow-inner relative">
+                            <img src="Ancient Ruins.jpg" onerror="this.src='https://placehold.co/400x300/cbd5e1/475569?text=Ancient+Ruins'" alt="Ancient Ruins" class="w-full h-full object-cover">
+                        </div>
+                        <select class="vocab-select w-full p-2 rounded border border-slate-300 text-sm focus:outline-none focus:border-purple-500" data-answer="archaeological">
+                            <option value="">Select word...</option>
+                            <option value="turquoise">Turquoise</option>
+                            <option value="extravagant">Extravagant</option>
+                            <option value="remote">Remote</option>
+                            <option value="amphitheater">Amphitheater</option>
+                            <option value="archaeological">Archaeological</option>
+                        </select>
+                    </div>
+                    <!-- Image 5 -->
+                    <div class="flex flex-col items-center gap-3 bg-slate-50 p-3 rounded-xl border border-slate-200">
+                        <div class="w-full aspect-[4/3] rounded-lg overflow-hidden bg-slate-200 shadow-inner relative">
+                            <img src="Amphitheatre.jpg" onerror="this.src='https://placehold.co/400x300/cbd5e1/475569?text=Circular+Ruins+No+Roof'" alt="Circular Ruins" class="w-full h-full object-cover">
+                        </div>
+                        <select class="vocab-select w-full p-2 rounded border border-slate-300 text-sm focus:outline-none focus:border-purple-500" data-answer="amphitheater">
+                            <option value="">Select word...</option>
+                            <option value="turquoise">Turquoise</option>
+                            <option value="extravagant">Extravagant</option>
+                            <option value="remote">Remote</option>
+                            <option value="amphitheater">Amphitheater</option>
+                            <option value="archaeological">Archaeological</option>
+                        </select>
+                    </div>
+                </div>
+                
+                <div class="flex justify-center">
+                    <button id="btn-check-vocab" class="bg-purple-600 text-white px-6 py-3 rounded-lg font-medium hover:bg-purple-700 transition shadow-md">Check Answers</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- ==================== SLIDE 3 (NEW) CCQs ==================== -->
+        <div class="slide flex-col h-full w-full p-8 items-center justify-center overflow-y-auto custom-scroll" id="slide-3">
+             <div class="flex justify-between items-center mb-4 w-full max-w-6xl">
+                <span class="bg-purple-100 text-purple-800 text-xs font-semibold px-2.5 py-0.5 rounded uppercase">Concept Checking</span>
+            </div>
+            
+            <div class="max-w-6xl w-full">
+                <h2 class="text-2xl font-bold text-slate-800 mb-6">Concept Checking Questions (CCQs)</h2>
+                
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                    <!-- Card 1: Remote -->
+                    <div class="bg-white p-5 rounded-lg shadow-sm border border-slate-200 flex flex-col justify-between">
+                        <p class="font-bold text-xl mb-4 text-center bg-purple-50 text-purple-800 py-2 rounded uppercase tracking-wider border border-purple-100">Remote</p>
+                        <div class="text-base text-gray-700 mb-4 border-l-4 border-purple-200 pl-3">
+                            <strong>Q:</strong> Are there many people living here?<br>
+                            <button class="text-sm text-blue-600 underline mt-2 focus:outline-none" onclick="toggleDetails('ccq-remote1')">Show Answer</button>
+                            <span id="ccq-remote1" class="hidden text-red-600 font-bold ml-2">No.</span>
+                        </div>
+                         <div class="text-base text-gray-700 border-l-4 border-purple-200 pl-3">
+                            <strong>Q:</strong> Is it close to a big, busy city?<br>
+                            <button class="text-sm text-blue-600 underline mt-2 focus:outline-none" onclick="toggleDetails('ccq-remote2')">Show Answer</button>
+                            <span id="ccq-remote2" class="hidden text-red-600 font-bold ml-2">No.</span>
+                        </div>
+                    </div>
+
+                    <!-- Card 2: Turquoise -->
+                    <div class="bg-white p-5 rounded-lg shadow-sm border border-slate-200 flex flex-col justify-between">
+                        <p class="font-bold text-xl mb-4 text-center bg-purple-50 text-purple-800 py-2 rounded uppercase tracking-wider border border-purple-100">Turquoise</p>
+                        <div class="text-base text-gray-700 mb-4 border-l-4 border-purple-200 pl-3">
+                            <strong>Q:</strong> Is this color dark blue?<br>
+                            <button class="text-sm text-blue-600 underline mt-2 focus:outline-none" onclick="toggleDetails('ccq-turq1')">Show Answer</button>
+                            <span id="ccq-turq1" class="hidden text-red-600 font-bold ml-2">No.</span>
+                        </div>
+                         <div class="text-base text-gray-700 border-l-4 border-purple-200 pl-3">
+                            <strong>Q:</strong> Is it a mix of green and light blue?<br>
+                            <button class="text-sm text-blue-600 underline mt-2 focus:outline-none" onclick="toggleDetails('ccq-turq2')">Show Answer</button>
+                            <span id="ccq-turq2" class="hidden text-green-600 font-bold ml-2">Yes.</span>
+                        </div>
+                    </div>
+                    
+                    <!-- Card 3: Extravagant -->
+                    <div class="bg-white p-5 rounded-lg shadow-sm border border-slate-200 flex flex-col justify-between">
+                        <p class="font-bold text-xl mb-4 text-center bg-purple-50 text-purple-800 py-2 rounded uppercase tracking-wider border border-purple-100">Extravagant</p>
+                        <div class="text-base text-gray-700 mb-4 border-l-4 border-purple-200 pl-3">
+                            <strong>Q:</strong> Does this cost only a little bit of money?<br>
+                            <button class="text-sm text-blue-600 underline mt-2 focus:outline-none" onclick="toggleDetails('ccq-extrav1')">Show Answer</button>
+                            <span id="ccq-extrav1" class="hidden text-red-600 font-bold ml-2">No.</span>
+                        </div>
+                         <div class="text-base text-gray-700 border-l-4 border-purple-200 pl-3">
+                            <strong>Q:</strong> Is it simple and plain?<br>
+                            <button class="text-sm text-blue-600 underline mt-2 focus:outline-none" onclick="toggleDetails('ccq-extrav2')">Show Answer</button>
+                            <span id="ccq-extrav2" class="hidden text-red-600 font-bold ml-2">No.</span>
+                        </div>
+                    </div>
+
+                    <!-- Card 4: Archaeological -->
+                    <div class="bg-white p-5 rounded-lg shadow-sm border border-slate-200 flex flex-col justify-between md:col-start-1 md:col-end-3 lg:col-start-auto lg:col-end-auto">
+                        <p class="font-bold text-xl mb-4 text-center bg-purple-50 text-purple-800 py-2 rounded uppercase tracking-wider border border-purple-100">Archaeological</p>
+                        <div class="text-base text-gray-700 mb-4 border-l-4 border-purple-200 pl-3">
+                            <strong>Q:</strong> Is this about modern, new buildings?<br>
+                            <button class="text-sm text-blue-600 underline mt-2 focus:outline-none" onclick="toggleDetails('ccq-arch1')">Show Answer</button>
+                            <span id="ccq-arch1" class="hidden text-red-600 font-bold ml-2">No.</span>
+                        </div>
+                         <div class="text-base text-gray-700 border-l-4 border-purple-200 pl-3">
+                            <strong>Q:</strong> Is it about studying very old history and ruins?<br>
+                            <button class="text-sm text-blue-600 underline mt-2 focus:outline-none" onclick="toggleDetails('ccq-arch2')">Show Answer</button>
+                            <span id="ccq-arch2" class="hidden text-green-600 font-bold ml-2">Yes.</span>
+                        </div>
+                    </div>
+
+                    <!-- Card 5: Amphitheater -->
+                    <div class="bg-white p-5 rounded-lg shadow-sm border border-slate-200 flex flex-col justify-between">
+                        <p class="font-bold text-xl mb-4 text-center bg-purple-50 text-purple-800 py-2 rounded uppercase tracking-wider border border-purple-100">Amphitheater</p>
+                        <div class="text-base text-gray-700 mb-4 border-l-4 border-purple-200 pl-3">
+                            <strong>Q:</strong> Does this building have a roof?<br>
+                            <button class="text-sm text-blue-600 underline mt-2 focus:outline-none" onclick="toggleDetails('ccq-amph1')">Show Answer</button>
+                            <span id="ccq-amph1" class="hidden text-red-600 font-bold ml-2">No.</span>
+                        </div>
+                         <div class="text-base text-gray-700 border-l-4 border-purple-200 pl-3">
+                            <strong>Q:</strong> Do people go here to watch performances?<br>
+                            <button class="text-sm text-blue-600 underline mt-2 focus:outline-none" onclick="toggleDetails('ccq-amph2')">Show Answer</button>
+                            <span id="ccq-amph2" class="hidden text-green-600 font-bold ml-2">Yes.</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- ==================== SLIDE 4 ==================== -->
+        <div class="slide flex-col h-full w-full p-10 items-center justify-center" id="slide-4">
+<!-- ... existing code ... -->
+        <!-- ==================== SLIDE 11 ==================== -->
+        <div class="slide flex-col h-full w-full p-10 items-center justify-center" id="slide-11">
+            <div class="max-w-4xl w-full bg-white rounded-2xl shadow-lg p-8 border border-slate-100 text-center">
+                <span class="text-sm font-bold text-emerald-500 uppercase tracking-wider mb-2 block">Exit Ticket</span>
+                <h2 class="text-3xl font-bold text-slate-800 mb-6">Self-Assessment Checklist</h2>
+<!-- ... existing code ... -->
+    <!-- Navigation Controls -->
+    <div class="controls">
+        <div class="flex items-center gap-4">
+            <button class="btn btn-secondary" onclick="prevSlide()" id="prevBtn" disabled>
+                <i class="fas fa-chevron-left"></i> Prev
+            </button>
+            <span id="slideIndicator" class="text-sm font-semibold text-gray-500 w-24 text-center">Slide 1 / 11</span>
+            <button class="btn btn-secondary" onclick="nextSlide()" id="nextBtn">
+                Next <i class="fas fa-chevron-right"></i>
+            </button>
+        </div>
+        
+        <div class="flex items-center gap-4">
+            <div class="flex items-center gap-2">
+                <label for="slideSelect" class="text-sm text-gray-500">Jump to:</label>
+                <select id="slideSelect" class="border border-gray-300 rounded p-1 text-sm outline-none" onchange="goToSlide(parseInt(this.value))">
+                    <option value="1">1. Lead-in</option>
+                    <option value="2">2. Vocabulary (Meaning)</option>
+                    <option value="3">3. Concept Checking (CCQs)</option>
+                    <option value="4">4. Vocabulary (Form/Pronunciation)</option>
+                    <option value="5">5. Reading: Scanning</option>
+                    <option value="6">6. Reading Texts</option>
+                    <option value="7">7. Scanning Answers</option>
+                    <option value="8">8. Detailed Reading Task</option>
+                    <option value="9">9. Detailed Answers</option>
+                    <option value="10">10. Follow-Up Speaking</option>
+                    <option value="11">11. Exit Ticket</option>
+                </select>
+            </div>
+<!-- ... existing code ... -->
+<script>
+    let currentSlide = 1;
+    const totalSlides = 11;
+    const activeTimers = [];
+
+    document.addEventListener("DOMContentLoaded", () => {
+<!-- ... existing code ... -->
